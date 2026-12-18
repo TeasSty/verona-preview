@@ -1,0 +1,8 @@
+# Local demonstration exports
+/hero-*.png
+/preview-*.png
+/preview-check-*.jpg
+/Verona-concept.zip
+
+# Local configuration
+.env*
